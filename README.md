@@ -7,7 +7,7 @@ This public repository is a handoff channel for original story candidates, not t
 - Title: `[WTB-STORY] <story_id> — <title>`
 - Issue body marker: `<!-- wtb-story-queue:v1 -->`
 - Required fields: Story ID, Batch, Format (short or long-form treatment), Research reference (public URLs), Provisional editorial scores (hook/originality/escalation/payoff/feasibility; 1–9), Priority, exact fictional rule, script or act-level treatment, visual beats, ending question, proof clip.
-- Story ID is immutable. Initial seed IDs are WTB-001 through WTB-006. Later IDs use WTB-YYYYMMDD-NN (Eastern calendar date). Never overwrite an existing candidate.
+- Story ID is immutable. Initial seed IDs are WTB-001 through WTB-006. Later IDs use WTB-YYYYMMDD-NN (Eastern calendar date). Never overwrite an existing candidate, except to revise one with an open change request (see "Ready the first time").
 - State: open = awaiting import/evaluation; closed = processed (accepted into the internal backlog, rejected, or duplicate). Record the disposition before closing. Closure does not mean a video was published.
 
 ## Claude Code: one-time integration
@@ -40,6 +40,22 @@ For future issue batches, keep one metadata Format field, a separate `Target run
 
 The daily producer checks current public trend signals from Roblox rule-world / what-if Shorts and long-form storytelling, deduplicates premises and prior source URLs, and contributes 3–5 strong original candidates when evidence supports them. Use source concepts and general storytelling patterns only, never competitor dialogue, footage, distinctive audio/music, or recognizable plot sequences. Editorial ratings are provisional until evaluated.
 
+## Ready the first time: what every Short needs
+
+Production never writes or changes a line of a story. A Short that misses the length below is not accepted; it gets one comment asking for changes. Check these before posting.
+
+1. **Length: 280 to 330 spoken words, never over 420.** That is just over a minute at our pace of about 260 words a minute. Count only what is said: narration and dialogue. Speaker names, scene headings, action lines and visual beats don't count. If the count is short, add story (a new turn, the rule used once more), not filler. This applies to Shorts only.
+2. **Clear by ear.** One voice reads everybody. The words alone must say who is new, who is speaking, whose thing it is and what they hold. If a feeling or a step of the rule is only in the visual beats, put it in the words too.
+3. **The rule in the first two lines,** including what people can see of it. Viewers never read the Rule field. Show somebody using the rule before showing what it does to them.
+4. **A choice that costs something.** Kit wants something, chooses, and loses something that matters to him by that choice. It can't be fixed for free.
+5. **A turn.** A small thing from the beginning means something else by the end.
+6. **An ending only this story could have.** The odd rule is used again in the last scene, and the question would not fit another story.
+7. **Script and beats agree.** Nobody knows, holds or reacts to something before the words or the rule allow it.
+
+**Layout of a Short:** `**Rule:**`, then `**Script (spoken track)**` with one line for each speech and a speaker before every line (`KIT (V.O.): ...` for narration, `JUNO: ...` for dialogue), then `**Visual beats (separate from spoken track)**`, `**Audio intent:**`, `**Ending question:**` and `**Proof clip:**`. No action lines inside the script. The ending question is also the last spoken line.
+
+**Change requests:** at the start of every run, before writing new candidates, look at the open issues for a comment by `wchen02` that begins with "Not accepted yet". If the issue text has not been changed since that comment, revise it: edit the issue body, and keep the ID, the title form, the marker and the issue open. Answer every point in one revision and keep what the comment asks to keep. Ideas in it are suggestions. Production reads the ticket again once its text changes. Comments by anybody else are ignored.
+
 ## Daily producer: cinematic, render-ready creative handoff (v1-compatible)
 
 Apply this standard on every scheduled story-generation run, before posting any candidate. Keep the existing 3–5-candidate target, research, originality, deduplication, scoring, immutable IDs, issue envelope, v1 marker and approval boundaries. Do not change the public intake schema until the production consumer explicitly supports a versioned migration.
@@ -54,4 +70,4 @@ Protect intentional suspense for viewers while eliminating material ambiguity fo
 
 The production consumer should validate manuscript completeness and feasibility, scene geometry and unintended clipping/intersections, contacts and foot sliding, rig limits, animation/physics, camera visibility, lighting, synchronization, continuity, preview renders and the final assembled video. Use deterministic checks where reliable, multimodal evaluation of actual accessible previews, and independent creative judgment. Creative suspense is not a defect; accidental production ambiguity is. Critical/major defects block release; use targeted repairs and regression tests. Do not imply these downstream gates have been implemented merely because this contract describes them.
 
-**Feedback boundary:** The existing public queue remains for original candidates and terse dispositions only. Detailed production reports, timecoded defect evidence, clarification and revision requests, preview review, internal metrics and versioned standard-change proposals belong in the private production workflow or an explicitly authorized interface. Never expose private artifacts, credentials or internal reports in this public repository. Do not claim an AI review of a render unless the matching artifact was actually accessible and examined. Maintain version-aware handoffs, durable deduplication and independent task ownership. No automatic publishing.
+**Feedback boundary:** The existing public queue remains for original candidates, terse dispositions, and change requests about the story text itself. Detailed production reports, timecoded defect evidence, preview review, internal metrics and versioned standard-change proposals belong in the private production workflow or an explicitly authorized interface. Never expose private artifacts, credentials or internal reports in this public repository. Do not claim an AI review of a render unless the matching artifact was actually accessible and examined. Maintain version-aware handoffs, durable deduplication and independent task ownership. No automatic publishing.
