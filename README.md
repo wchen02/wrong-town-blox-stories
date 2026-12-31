@@ -38,6 +38,16 @@ For future issue batches, keep one metadata Format field, a separate `Target run
 
 ## Research cadence
 
+Read [the latest trend brief](TREND_BRIEF.md) before developing new stories. The trend monitor maintains that file from public evidence. The story producer owns issue creation and revisions. If the brief is missing, stale or incomplete, verify current public evidence independently. Never infer retention from views.
+
+## Creative variety
+
+Treat the brief as hypotheses to test. Compare new pitches with recent stories and each other. Vary the question the viewer wants answered, emotional tone, speaker, opening device, goal, opposition, turning point and final effect. A change of props alone does not create a different story. Avoid repeating a competition, apology or friendship lesson by default. Let other characters pursue goals that alter the outcome. Use different storytelling approaches across the batch, including an original alternative to the dominant trend when justified.
+
+The first two spoken lines can demonstrate the rule through action or dialogue. No stock opening phrase is required. A final question can be in character, a prediction, a mystery or a comic turn. Keep the v1 fields and spoken ending aligned. Long-form stories need independent act-level reversals and evidence appropriate to their format. Score each dimension independently. Reserve 9 for exceptional work with a specific reason.
+
+## Daily research and originality
+
 The daily producer checks current public trend signals from Roblox rule-world / what-if Shorts and long-form storytelling, deduplicates premises and prior source URLs, and contributes 3–5 strong original candidates when evidence supports them. Use source concepts and general storytelling patterns only, never competitor dialogue, footage, distinctive audio/music, or recognizable plot sequences. Editorial ratings are provisional until evaluated.
 
 ## Ready the first time: what every Short needs
@@ -47,7 +57,7 @@ Production never writes or changes a line of a story. A Short that misses the le
 1. **Length: 280 to 330 spoken words, never over 420.** That is just over a minute at our pace of about 260 words a minute. Count only what is said: narration and dialogue. Speaker names, scene headings, action lines and visual beats don't count. If the count is short, add story (a new turn, the rule used once more), not filler. This applies to Shorts only.
 2. **Clear by ear.** One voice reads everybody. The words alone must say who is new, who is speaking, whose thing it is and what they hold. If a feeling or a step of the rule is only in the visual beats, put it in the words too.
 3. **The rule in the first two lines,** including what people can see of it. Viewers never read the Rule field. Show somebody using the rule before showing what it does to them.
-4. **A choice that costs something.** Kit wants something, chooses, and loses something that matters to him by that choice. It can't be fixed for free.
+4. **A choice that costs something.** Give the protagonist a concrete desire and a choice that changes what is possible. The price can be trust, a secret, a belief, an opportunity or something tangible. Let the consequence last.
 5. **A turn.** A small thing from the beginning means something else by the end.
 6. **An ending only this story could have.** The odd rule is used again in the last scene, and the question would not fit another story.
 7. **Script and beats agree.** Nobody knows, holds or reacts to something before the words or the rule allow it.
