@@ -1,69 +1,74 @@
-# Wrong Town Blox • January 1, 2027
+# Wrong Town Blox • January 2, 2027
 
 ## What changed
 
-**The Snake King gained 762,982 views and Goal Post gained 690,734** between checks. Both are late-December Adrsh Roblox uploads. Goal Post moved from #14 to #9 and entered the 5M band. Transfer Student still has the largest observed audience at 9.42M but added only 1,561. Just A Flashlight enters the sample at 4.44M. Its crossing date is unknown.
+**Three newly located December Shorts lead on reach.** The Vultures, Missed a Spot and The Savanna all exceed 13M. They came from an expanded search of Adrsh Roblox’s catalog. Their threshold dates and current growth are unknown. The Dec 5 upload Transfer Student aged out.
 
-**Try** letting the audience notice a contradiction before the narrator does. **Retire** the default narrated town introduction and routine viewer poll. Among the latest 20 verified tickets (#2–21), all 13 Shorts open with “In my town” and 12 close with “Would you”. The two biggest gains belong to one creator, so avoid turning those titles or their near-three-minute runtimes into a house style.
+**Just a Flashlight led measured gains** with +1,466,884 since Jan 1, ahead of Goal Post (+945,718). Both are Adrsh uploads from Dec 28–30, both 2:59. The Snake King, Chameleon, Monster, Flashlight, Find Your Own Way Out and Names Make a Loop moved above 5M in displayed counts. The last had a stale baseline.
+
+**Try** a compact comic misunderstanding with one visible consequence. **Retire** the assumption that a longer mystery is the default. The three biggest hits span 64–171 upload seconds within one channel. Public counts measure reach. They cannot establish retention or explain performance.
 
 ## Ranked observations
 
-Dec 5, 2026 through Jan 1, 2027 inclusive. **20 Shorts from seven creators** including one dated carryover. 10M+ • none. 5M–<10M • #1–11. 1M–<5M • #12–20. No qualifying original standalone long-form episode verified even after extending the search to 90 days. Compilations and reactions excluded. This is a sample of accessible creator listings, not a platform-wide leaderboard.
+Dec 6, 2026–Jan 2, 2027 inclusive • **20 Shorts, six creators** • 10M+ #1–3 • 5M–<10M #4–19 • 1M–<5M #20. Latest available count per ID, including three missing Jan 2 readings and three dated overview estimates. Discovery included Dec 29 onward, seven-day rechecks, Spok Stories, OliverBlox and other creator searches. No verified standalone rule-world long form in the expanded 90-day search. Series edits, ambiguous movie collections and conflicting threshold signals excluded. Coverage is partial.
 
-| # | Video | Creator / count source | Dec 2026 upload | Runtime | Jan 1 | Dec 31 | Est. gain/day |
-|---:|---|---|---|---:|---:|---:|---:|
-| 1 | [Transfer Student💌](https://www.youtube.com/watch?v=ZJ_Un_5R-y4) | [R6Rants](https://vidiq.com/youtube-stats/channel/@r6rants/videos/) | Dec 5 | 2:23 | 9,415,320 | 9,413,759 | 2,557 |
-| 2 | [The Boy Who Ran Out of WORLD👑](https://www.youtube.com/watch?v=2sVgjCgY5OA) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 22 | 2:50 | — | 8,456,018 | — |
-| 3 | [In This Town, Nobody Ever Gets Sick](https://www.youtube.com/watch?v=NrnMMKJuis4) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/) | Dec 10 | — | ≈8,440,000 | ≈8,440,000 | — |
-| 4 | [The LIST📋💀](https://www.youtube.com/watch?v=wVM7Y9KqdU8) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 23 | 2:15 | 8,343,634 | 8,310,167 | 54,826 |
-| 5 | [In This Town, You Pick a Door When You Turn 12](https://www.youtube.com/watch?v=erl_V_OMVUs) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/) | Dec 12 | 2:46 | ≈8,100,000 | ≈8,080,000 | — |
-| 6 | [Main Character 💝](https://www.youtube.com/watch?v=SnIPybHOPW4) | [R6Rants](https://vidiq.com/youtube-stats/channel/@r6rants/videos/) | Dec 10 | 2:21 | 6,880,791 | 6,879,695 | 1,795 |
-| 7 | [If You Have The SAME Nickname, You're Meant To Be Together](https://www.youtube.com/watch?v=QRJVli3epFo) | [TeamDeam](https://vidiq.com/youtube-stats/channel/@teamdeam/videos/) | Dec 25 | 2:52 | 6,003,531* | 6,003,531 | — |
-| 8 | [In This Town, Nobody Ever Gets Hurt](https://www.youtube.com/watch?v=A_x9mHo0kfE) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/videos/) | Dec 13 | 2:52 | 5,952,236 | 5,952,236 | — |
-| 9 | [Goal POST🎯💀](https://www.youtube.com/watch?v=3PEXkI3QUFY) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 28 | 2:59 | 5,476,518 | 4,785,784 | 1,131,578 |
-| 10 | [Naughty LIST👹](https://www.youtube.com/watch?v=JiHMriiDg78) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 25 | 2:41 | 5,364,537 | 5,213,139 | 248,024 |
-| 11 | [She Thinks I'm A VAMPIRE 🧛](https://www.youtube.com/watch?v=RnsCyuxGOiA) | [R6Rants](https://vidiq.com/youtube-stats/channel/@r6rants/videos/) | Dec 18 | 2:52 | 5,199,247 | 5,195,644 | 5,903 |
-| 12 | [The Monster Who Ate The Town 😱](https://www.youtube.com/watch?v=rRj46ynfiMc) | [Ryex](https://vidiq.com/youtube-stats/channel/@ryexrblx/videos/) | Dec 25 | 2:46 | 4,986,543 | 4,946,240 | 66,025 |
-| 13 | [Find Your Own Way Out 💀PT1](https://www.youtube.com/watch?v=fh7wN9nfjuM) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 28 | 2:52 | 4,965,505 | 4,717,064 | 407,002 |
-| 14 | [In this town, we are all pretending to be one giant chameleon](https://www.youtube.com/watch?v=Ba8Hc31I45M) | [goopie](https://vidiq.com/youtube-stats/channel/@goopie_yt/videos/) | Dec 25 | 2:12 | 4,956,429 | 4,819,165 | 224,869 |
-| 15 | [My Best Friend Picked the Golden Slide. Now He Never Stops Smiling.](https://www.youtube.com/watch?v=a2L7QIDQ2uA) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/videos/) | Dec 14 | 2:47 | 4,896,971 | 4,896,971 | — |
-| 16 | [The Snake KING🐍👑](https://www.youtube.com/watch?v=sTBT_6qcTWM) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 29 | 2:58 | 4,686,447 | 3,923,465 | 1,249,936 |
-| 17 | [If Your Names Make A LOOP, You're Soulmates](https://www.youtube.com/watch?v=SNINd40Xd60) | [TeamDeam](https://vidiq.com/youtube-stats/channel/@teamdeam/videos/) | Dec 25 | 2:52 | 4,569,571* | 4,569,571 | — |
-| 18 | [What Have You SAVED💀](https://www.youtube.com/watch?v=Lvt2gZU6c3g) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 26 | 2:46 | 4,527,264 | 4,193,677 | 546,491 |
-| 19 | [Just A FLASHLIGHT🔦💀](https://www.youtube.com/watch?v=TIKDIWs9ra4) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 30 | 2:59 | 4,436,844 | — | — |
-| 20 | [In This Town, You Forget Everything When You Turn 12](https://www.youtube.com/watch?v=3eL4UWdLGd8) | [In This Town](https://www.youtube.com/watch?v=3eL4UWdLGd8) | Dec 7 | — | 3,753,106 | 3,753,106 | — |
+| # | Short | Creator / count source | Dec 2026 | Upload | Jan 2 | Jan 1 | Dec 31 | Gain/day |
+|---:|---|---|---|---:|---:|---:|---:|---:|
+| 1 | [The VULTURES](https://www.youtube.com/watch?v=Fb1c-a7y3GM) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/%40adrshroblox/) | Dec 12 | 1:04 | ≈14,690,000† | — | — | — |
+| 2 | [Missed A SPOT](https://www.youtube.com/watch?v=d_nicWKfEEI) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/%40adrshroblox/) | Dec 21 | 2:36 | ≈14,210,000† | — | — | — |
+| 3 | [The SAVANNA](https://www.youtube.com/watch?v=cbHpGz-JAvA) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/%40adrshroblox/) | Dec 14 | 2:51 | ≈13,200,000† | — | — | — |
+| 4 | [The Boy Who Ran Out of WORLD👑](https://www.youtube.com/watch?v=2sVgjCgY5OA) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 22 | 2:50 | — | — | 8,456,018 | — |
+| 5 | [In This Town, Nobody Ever Gets Sick](https://www.youtube.com/watch?v=NrnMMKJuis4) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/) | Dec 10 | — | ≈8,440,000 | ≈8,440,000 | ≈8,440,000 | — |
+| 6 | [The LIST📋💀](https://www.youtube.com/watch?v=wVM7Y9KqdU8) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 23 | 2:15 | — | 8,343,634 | 8,310,167 | — |
+| 7 | [In This Town, You Pick a Door When You Turn 12](https://www.youtube.com/watch?v=erl_V_OMVUs) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/) | Dec 12 | 2:46 | ≈8,130,000 | ≈8,100,000 | ≈8,080,000 | — |
+| 8 | [Main Character 💝](https://www.youtube.com/watch?v=SnIPybHOPW4) | [R6Rants](https://vidiq.com/youtube-stats/channel/@r6rants/videos/) | Dec 10 | 2:21 | 6,881,951 | 6,880,791 | 6,879,695 | 1,158 |
+| 9 | [Goal POST🎯💀](https://www.youtube.com/watch?v=3PEXkI3QUFY) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 28 | 2:59 | 6,422,236 | 5,476,518 | 4,785,784 | 943,752 |
+| 10 | [If You Have The SAME Nickname, You're Meant To Be Together](https://www.youtube.com/watch?v=QRJVli3epFo) | [TeamDeam](https://vidiq.com/youtube-stats/channel/@teamdeam/videos/) | Dec 25 | 2:52 | 6,204,351 | 6,003,531* | 6,003,531 | — |
+| 11 | [In This Town, Nobody Ever Gets Hurt](https://www.youtube.com/watch?v=A_x9mHo0kfE) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/) | Dec 13 | 2:52 | ≈5,960,000 | 5,952,236 | 5,952,236 | — |
+| 12 | [Just A FLASHLIGHT🔦💀](https://www.youtube.com/watch?v=TIKDIWs9ra4) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 30 | 2:59 | 5,903,728 | 4,436,844 | — | 1,463,834 |
+| 13 | [Naughty LIST👹](https://www.youtube.com/watch?v=JiHMriiDg78) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 25 | 2:41 | 5,615,392 | 5,364,537 | 5,213,139 | 250,333 |
+| 14 | [Find Your Own Way Out 💀PT1](https://www.youtube.com/watch?v=fh7wN9nfjuM) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 28 | 2:52 | 5,235,678 | 4,965,505 | 4,717,064 | 269,611 |
+| 15 | [The Snake KING🐍👑](https://www.youtube.com/watch?v=sTBT_6qcTWM) | [Adrsh Roblox](https://vidiq.com/youtube-stats/channel/@adrshroblox/videos/) | Dec 29 | 2:58 | 5,228,817 | 4,686,447 | 3,923,465 | 541,242 |
+| 16 | [She Thinks I'm A VAMPIRE 🧛](https://www.youtube.com/watch?v=RnsCyuxGOiA) | [R6Rants](https://vidiq.com/youtube-stats/channel/@r6rants/videos/) | Dec 18 | 2:52 | 5,202,543 | 5,199,247 | 5,195,644 | 3,289 |
+| 17 | [In this town, we are all pretending to be one giant chameleon](https://www.youtube.com/watch?v=Ba8Hc31I45M) | [goopie](https://vidiq.com/youtube-stats/channel/@goopie_yt/videos/) | Dec 25 | 2:12 | 5,070,848 | 4,956,429 | 4,819,165 | 114,181 |
+| 18 | [If Your Names Make A LOOP, You're Soulmates](https://www.youtube.com/watch?v=SNINd40Xd60) | [TeamDeam](https://vidiq.com/youtube-stats/channel/@teamdeam/videos/) | Dec 25 | 2:52 | 5,021,186 | 4,569,571* | 4,569,571 | — |
+| 19 | [The Monster Who Ate The Town 😱](https://www.youtube.com/watch?v=rRj46ynfiMc) | [Ryex](https://vidiq.com/youtube-stats/channel/@ryexrblx/videos/) | Dec 25 | 2:46 | 5,021,067 | 4,986,543 | 4,946,240 | 34,452 |
+| 20 | [My Best Friend Picked the Golden Slide. Now He Never Stops Smiling.](https://www.youtube.com/watch?v=a2L7QIDQ2uA) | [Kip Stories](https://vidiq.com/youtube-stats/channel/@kipstoriess/videos/) | Dec 14 | 2:47 | — | 4,896,971 | 4,896,971 | — |
 
-**Reading the table.** Observed Jan 1 at 08:04 Eastern against Dec 31 at 17:24–17:26. Rates use the midpoint interval of 879 minutes and positive changes in exact counts from matching vidIQ listings. They describe the change in displayed totals, not a full day of traffic or a forecast. Source refresh lag can bunch gains. Dashes indicate unavailable data or unknown growth, including unchanged snapshots. * TeamDeam still shows Dec 31. #2 rolled off the accessible listing and ranks on its last verified count. #3 and #5 use rounded overview numbers. #20 uses indexed YouTube metadata. Runtime comes from the linked listings except [#5 on SozAI](https://sozai.app/transcript/town-door-turn-12-choice/). [YouTube](https://www.youtube.com/watch?v=erl_V_OMVUs) dates #5 to Dec 12, a day earlier than the tracker.
+Checked Jan 2 at 08:07 Eastern against Jan 1 at 08:04 (1,443 minutes, rounded to minutes). Dec 31 checks were 17:24–17:26. Rates use exact same-listing changes × 1,440/1,443. Tracker refreshes can lag. Dashes mean unknown. * Jan 1 repeated Dec 31 data. † Jan 2 lookup of the common Jan 1 vidIQ overview for #1–3, rounded well above the floor. [GridVids](https://gridvids.com/adrsh-roblox) supplies their runtimes. Other durations use linked listings except [#7](https://sozai.app/transcript/town-door-turn-12-choice/), dated Dec 12 by YouTube vs Dec 13 on vidIQ. Tracker upload dates as displayed where local publication times are unavailable.
 
-**Outside the panel.** Watch the compact comedy below. Prior observations retained for [Enjoy the Curb](https://www.youtube.com/watch?v=Jaqzm2G4_Yw) (Adrsh Roblox, Dec 22, 2:51, 3,423,361 on Dec 31) and [unfinished sentence](https://www.youtube.com/watch?v=88lMbuy7IGY) (In This Town, Dec 19, 1:06, [1,803,875 on Jan 1](https://vidiq.com/youtube-stats/channel/@inthistownq5v0/videos/) vs 1,559,319 on Dec 31, up 244,556 or 15.7%. The original baseline did not give a precise time for this separate observation, so daily rate is unknown). [Previous snapshot and sources](https://github.com/wchen02/wrong-town-blox-stories/commits/main/TREND_BRIEF.md).
+**Outside the twenty.** [What Have You Saved](https://www.youtube.com/watch?v=Lvt2gZU6c3g), Adrsh Short, Dec 26, 2:46, [4,758,489](https://vidiq.com/youtube-stats/channel/%40adrshroblox/videos/) vs 4,527,264 vs 4,193,677 in table order (+230,744/day). [Illegal to Finish a…](https://www.youtube.com/watch?v=88lMbuy7IGY), In This Town Short, Dec 19, 1:06, [1,999,640](https://vidiq.com/youtube-stats/channel/%40inthistownq5v0/videos/) vs 1,803,875 vs 1,559,319 (+195,358/day). Net lengths unknown. [Prior counts and links](https://github.com/wchen02/wrong-town-blox-stories/commits/main/TREND_BRIEF.md) include Dec 5 Transfer Student (9,415,320 Jan 1, 9,413,759 Dec 31), Forget Everything (3,753,106 both days) and Enjoy the Curb (3,423,361 Dec 31).
 
 ## Evidence behind the ideas
 
-1. **Transfer Student · title and metadata.** #1 and #6 are R6Rants uploads five days apart, only two seconds apart in length. Both added under 2,000 views between observations. Good examples of established reach, weak evidence of new momentum. Test whether a newcomer can expose a strange local rule through one ordinary mistake.
-2. **The Boy Who Ran Out of World · prior listing and [title metadata](https://gridvids.com/adrsh-roblox/the-boy-who-ran-out-of-world).** An impossible shortage is easy to phrase as a question. Its Dec 31 count was within 2% of #4 despite a 35-second duration difference and adjacent upload dates. Neither the actual opening nor the cause of that similarity is known.
-3. **Nobody Ever Gets Sick · title only.** Compare #8, three days later. Its [creator description](https://www.youtube.com/watch?v=A_x9mHo0kfE) attaches immunity to a fragile object. Two immunity promises in 20 titles, both Kip. A creator-specific theme, with no proof of a broad preference.
-4. **The List · title only.** #4 and #10 both mention lists and were uploaded two days apart. The smaller #10 added 151,398 versus #4’s 33,467. Seasonal timing and age could explain the difference. Test a public decision whose meaning changes when the audience learns who wrote it.
-5. **Pick a Door · [timed captions](https://youtube2text.diguardia.org/v/in-this-town-you-pick-a-door-when-you-turn-12-erl_V_OMVUs).** A choice looks easy until a souvenir gains a second meaning. Compare [#20’s description](https://www.youtube.com/watch?v=3eL4UWdLGd8), which ties memory loss to midnight. Two age-twelve titles in 20 across two creators. Only #5 supports scene timing.
+The five leaders support **title and metadata comparisons only**. No verified scene order, spoken language or narrative boundaries for them. Rank links identify each supporting video.
 
-**Countercheck.** #7 and #17 use names as compatibility tests, both TeamDeam, same upload date and 172 seconds each. A repeated device within one channel is weak evidence of transfer. The strongest growth pair (#9 and #16) runs 179 and 178 seconds. Creator, release age and distribution are confounded. Public counts do not establish retention or cause.
+1. **[The Vultures](https://vidiq.com/youtube-stats/channel/%40adrshroblox/videos/Fb1c-a7y3GM/)** names a group without stating a rule. At 64s it is 107s shorter than #3, same creator and only two days apart. A compact outlier worth testing.
+2. **[Missed a Spot](https://vidiq.com/youtube-stats/channel/%40adrshroblox/videos/d_nicWKfEEI/)** implies a mistake but withholds the object. Compare #4 a day later, 14s longer, which explicitly names the impossible shortage. Ask which framing prompts a more specific prediction.
+3. **[The Savanna](https://vidiq.com/youtube-stats/channel/%40adrshroblox/videos/cbHpGz-JAvA/)** names a setting. All three leaders use at most three English title words. So do #6, #8, #9, #12, #13 and #15. That is 9/20 across two creators, eight from Adrsh. Channel identity and distribution are plausible explanations. Low confidence outside this creator.
+4. **Ran Out of World** and #6 were released a day apart, with similar last visible totals despite 35s difference in runtime. Their counts are from different dates. The title offers a scarcity question, with no evidence about its resolution.
+5. **Nobody Ever Gets Sick** and #11 promise immunity three days apart. Two of 20, one creator. [#11’s description](https://www.youtube.com/watch?v=A_x9mHo0kfE) links safety to a fragile object. Only the description supports that detail.
+
+**Matched countercheck.** #10 and #18 use names to signal compatibility (2/20, TeamDeam alone). Both Dec 25, both 172s, yet separated by 1,183,165 views. Same format, creator, age and length leave substantial variation. Audience mix, language and exposure remain uncontrolled.
 
 ## Length and pacing
 
-| Short-form group | Runtime n | Median seconds | Middle 50% |
+| Shorts | Upload n | Median seconds | Middle 50% |
 |---|---:|---:|---:|
-| All | 18 | 168.5 | 162.25–172 |
-| Top five | 4 | 154.5 | too few |
-| Others | 14 | 172 | 166–172 |
-| 5M–<10M | 10 | 168 | 147.5–172 |
-| 1M–<5M | 8 | 169.5 | 166–173.5 |
+| All | 19 | 170 | 158.5–172 |
+| Top five | 4 | 163 | too few |
+| Others | 15 | 172 | 163.5–172 |
+| 10M+ | 3 | 156 | too few |
+| 5M–<10M | 15 | 172 | 163.5–172 |
+| 1M–<5M | 1 | 167 | too few |
 
-Linear quartiles. Four uploads cluster at 132–143 seconds and fourteen at 161–179. No 10M+ sample. Standalone long form has n=0 for all measures. No usable speech or scene timing for 19 of the current 20. Silence and dialogue share cannot be isolated reliably.
+Linear quartiles. One 64s outlier, three at 132–141s and fifteen at 156–179s. Four of the top five are Adrsh. The newer Dec 28–30 uploads have less exposure than the mid-December leaders. Genre and language cannot be consistently matched. Standalone long form has n=0 for every metric and no defensible act-length recommendation.
 
-**Current story measures, n=1.** #5 runs 166 seconds. English captions span 0:00 to the music-only cue at about 2:44. Approximate medians from this single observation are 164 narrative seconds, 743 words and 272 effective wpm including pauses. No meaningful interquartile range.
+**Current narrative measures.** [#7 timed English captions](https://youtube2text.diguardia.org/v/in-this-town-you-pick-a-door-when-you-turn-12-erl_V_OMVUs) run from 0:00 to the music cue at 2:44 of 2:46. Net seconds, spoken words and effective wpm each have n=1, medians ≈164s, 743 and 272 respectively, no quartiles. All three measures and boundaries unknown for the other 19. No reliable dialogue share or silence lengths.
 
-**Older benchmark only.** [One Block](https://www.youtube.com/watch?v=v4l5nprkFrc) · Ryex Short · Dec 3 · [4,429,858 views, 2:39](https://vidiq.com/youtube-stats/channel/@ryexrblx/videos/) vs 4,422,837 on Dec 31 without a precise original observation time. [English captions](https://youtube2text.diguardia.org/v/in-this-town-everyone-lives-on-one-block-roblox-rblx-stories-v4l5nprkFrc) put the story at 0:00–about 2:36 before the subscription request. Approximately 156 seconds, 725 words and 279 wpm. Both counts tokenize caption text programmatically after removing timestamps, markers, music and non-story speech. No duplicate consecutive cues found. Boundaries are approximate.
+**Older benchmark only.** [One Block](https://www.youtube.com/watch?v=v4l5nprkFrc), Ryex Short, Dec 3, 2:39, [4,438,219](https://vidiq.com/youtube-stats/channel/%40ryexrblx/videos/) Jan 2 vs 4,429,858 Jan 1 and 4,422,837 Dec 31. [English captions](https://youtube2text.diguardia.org/v/in-this-town-everyone-lives-on-one-block-roblox-rblx-stories-v4l5nprkFrc) span 0:00–about 2:36 before the subscription appeal. ≈156s, 725 words, 279 wpm. Both tracks counted programmatically after removing timestamps, speaker markers, music, repeated adjacent cues and unrelated closing speech. Effective wpm includes pauses.
 
-| Story beat | #5 elapsed / share | Older benchmark elapsed / share |
+| Story beat | #7 elapsed / share | Older benchmark elapsed / share |
 |---|---|---|
 | Hook | 0:00 / 0% · compulsory choice | 0:00 / 0% · tiny living space |
 | Personal conflict | 0:14 / 9% · approaching birthday | 0:07 / 4% · effort goes unrewarded |
@@ -72,12 +77,12 @@ Linear quartiles. Four uploads cluster at 132–143 seconds and fourteen at 161�
 | Turn | 2:21 / 86% · takes the feared option | 2:02 / 78% · rival changes sides |
 | Payoff | 2:40 / 98% · new role | 2:34 / 99% · position reversed |
 
-Both timed cases across two creators reinterpret evidence near halfway. This is a low-confidence experiment drawn from two available English transcripts, one outside the window. It is not a timing rule.
+Both English caption samples reinterpret a clue at 51–57%, across two creators but only one current case. This is a tentative test. Neither fits the README’s 280–330 words at 260 wpm (65–76s before holds).
 
 ## Experiments for the next batch
 
-- **Mystery (#5).** Can listeners explain the clue twice? Test a 73–78 second cut with 305–320 words. Reinterpret the clue near 37–40 seconds in one version and later in another. Ask for predictions before the reveal and an explanation afterward.
-- **Comedy (#7, #17 and the 66-second unfinished-sentence benchmark).** Can viewers predict a mismatch before the characters do? Try 280–295 words in 67–72 seconds. Compare an awkward exchange with a narrated explanation. Listen for the first unprompted laugh.
-- **Collective absurdity (#14).** What happens if one person quietly opts out? Test a silent visual contradiction against a spoken opening while keeping the rule clear by ear in the first two lines. Ask what each character stands to lose.
+The last 20 verified stories (#5–24) include 13 Shorts. Ten start with “In my town” and ten end with “Would you”. The newest three break both habits. Two use live musical performances. Give that setting a rest.
 
-These are proportional adaptations or original tests. The README allows 280–330 words, roughly 65–76 seconds at 260 wpm before holds. Neither measured story fits directly. Preserve normal delivery and earn pauses. Defer long-form length recommendations until comparable episodes qualify.
+- **Compact comedy, #1 and Illegal to Finish a…** Can a viewer spot the mistake before the speaker does? Try 280–286 words in 65–68s, close to the upload lengths only. Compare a visible mistake against an offscreen sound with identical dialogue. Ask what went wrong after ten seconds.
+- **Social suspense, #5 and #11.** Who benefits from a seemingly perfect guarantee? Try 295–305 words in 70–73s. Let a skeptical beneficiary refuse it. Compare a reassuring title with a consequence-led title and ask viewers to predict the cost. Original timing test from titles, no observed scene claim.
+- **Countertrend mystery, #7 and One Block.** Can the audience defend two readings of one clue? Try 310–320 words in 74–78s. Compare reinterpretation at 38–43s with a later reveal. Ask what changed and whether the ending still makes sense. Proportional adaptation only. Budget any remaining seconds for deliberate holds.
